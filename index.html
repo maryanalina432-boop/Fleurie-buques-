@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleurie Buquês | Buquês Artesanais & Personalizados</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            creme: '#FAF6F2',
+            rosado: '#F3E4E6',
+            roseaccent: '#C97B84',
+            bordo: '#5A1E2A',
+            bordoDark: '#3E121B',
+            carvao: '#23191B',
+            areia: '#E9DDD6'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-creme text-carvao font-sans antialiased selection:bg-rosado selection:text-bordo">
+
+  <!-- Cabeçalho -->
+  <header class="sticky top-0 z-40 bg-creme/95 backdrop-blur border-b border-areia">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-serif text-2xl font-bold tracking-wide text-bordo">
+        Fleurie Buquês
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-carvao/80">
+        <a href="#colecao" class="hover:text-bordo transition">Coleção Completa</a>
+        <a href="#modelos" class="hover:text-bordo transition">Modelos</a>
+        <a href="#encomenda" class="hover:text-bordo transition">Encomendar</a>
+      </nav>
+      <a href="#encomenda" class="inline-flex items-center gap-2 bg-bordo hover:bg-bordoDark text-white text-sm font-semibold px-4 py-2 rounded-full transition shadow-sm">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Fazer Pedido</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Seção Principal -->
+  <section id="colecao" class="py-10 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-areia">
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-2xl bg-rosado/40 aspect-[3/4] max-h-[540px] mx-auto">
+            <img
+              src="1796079468866.jpg"
+              alt="Coleção Fleurie Buquês"
+              class="w-full h-full object-cover"
+            >
+          </div>
+        </div>
+        <div class="lg:col-span-6 space-y-5">
+          <span class="inline-block bg-rosado text-bordo text-xs font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+            Coleção Exclusiva Fleurie Buquês
+          </span>
+          <h1 class="font-serif text-3xl sm:text-5xl font-bold text-bordo leading-tight">
+            Presentes feitos à mão para emocionar em cada detalhe
+          </h1>
+          <p class="text-carvao/75 text-base sm:text-lg leading-relaxed">
+            Buquês artesanais e personalizados feitos com cuidado para cada ocasião.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#modelos" class="inline-flex items-center justify-center bg-bordo hover:bg-bordoDark text-white font-semibold px-6 py-3 rounded-full transition">
+              Ver Todos os Modelos
+            </a>
+            <a href="#encomenda" class="inline-flex items-center justify-center border border-bordo text-bordo hover:bg-rosado/50 font-semibold px-6 py-3 rounded-full transition">
+              Personalizar Buquê
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Modelos -->
+  <section id="modelos" class="py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <span class="text-xs font-semibold uppercase tracking-widest text-roseaccent">Nossos Modelos</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-bordo">Escolha o buquê ideal</h2>
+        <p class="text-carvao/70">Clique em selecionar para preencher automaticamente o modelo no formulário de encomenda.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Modelo 1 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-areia shadow-sm flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden bg-rosado/30">
+            <img src="ad17bda436040b9ae62fb835ed7251c2.jpg" alt="Buquê de Rosas de Cetim Vermelhas" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-bordo">Buquê de Rosas de Cetim Vermelhas</h3>
+              <p class="text-sm text-carvao/75 mt-1.5">Rosas feitas à mão em cetim vermelho.</p>
+            </div>
+            <button type="button" onclick="selecionarModelo('Buquê de Rosas de Cetim Vermelhas')" class="w-full bg-bordo hover:bg-bordoDark text-white font-semibold py-2.5 px-4 rounded-xl transition">
+              Selecionar
+            </button>
+          </div>
+        </article>
+
+        <!-- Modelo 2 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-areia shadow-sm flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden bg-rosado/30">
+            <img src="896cd161aa17caded89fa9242add76db.jpg" alt="Buquê de Borboletas Iluminado" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-bordo">Buquê de Borboletas Iluminado</h3>
+              <p class="text-sm text-carvao/75 mt-1.5">Borboletas com iluminação delicada.</p>
+            </div>
+            <button type="button" onclick="selecionarModelo('Buquê de Borboletas Iluminado')" class="w-full bg-bordo hover:bg-bordoDark text-white font-semibold py-2.5 px-4 rounded-xl transition">
+              Selecionar
+            </button>
+          </div>
+        </article>
+
+        <!-- Modelo 3 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-areia shadow-sm flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden bg-rosado/30">
+            <img src="b79e675e516151579202326b0224818c.jpg" alt="Buquê de Limpador de Cachimbos" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-bordo">Buquê de Limpador de Cachimbos</h3>
+              <p class="text-sm text-carvao/75 mt-1.5">Flores artesanais em limpador de cachimbos.</p>
+            </div>
+            <button type="button" onclick="selecionarModelo('Buquê de Limpador de Cachimbos')" class="w-full bg-bordo hover:bg-bordoDark text-white font-semibold py-2.5 px-4 rounded-xl transition">
+              Selecionar
+            </button>
+          </div>
+        </article>
+
+        <!-- Modelo 4 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-areia shadow-sm flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden bg-rosado/30">
+            <img src="f3a5bc18677cf82fc76e3824073f9a5b.jpg" alt="Buquê com Fotos" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-bordo">Buquê com Fotos</h3>
+              <p class="text-sm text-carvao/75 mt-1.5">Buquê personalizado com fotos.</p>
+            </div>
+            <button type="button" onclick="selecionarModelo('Buquê com Fotos')" class="w-full bg-bordo hover:bg-bordoDark text-white font-semibold py-2.5 px-4 rounded-xl transition">
+              Selecionar
+            </button>
+          </div>
+        </article>
+
+        <!-- Modelo 5 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-areia shadow-sm flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden bg-rosado/30">
+            <img src="7a66bfab22f036804897497221a5f912.jpg" alt="Buquê Romântico em Limpador de Cachimbos com Fotos" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-bordo">Buquê Romântico em Limpador de Cachimbos com Fotos</h3>
+              <p class="text-sm text-carvao/75 mt-1.5">Limpador de cachimbos com fotos e mensagem romântica.</p>
+            </div>
+            <button type="button" onclick="selecionarModelo('Buquê Romântico em Limpador de Cachimbos com Fotos')" class="w-full bg-bordo hover:bg-bordoDark text-white font-semibold py-2.5 px-4 rounded-xl transition">
+              Selecionar
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário de Encomenda via WhatsApp -->
+  <section id="encomenda" class="py-12 sm:py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-areia shadow-sm">
+        <div class="space-y-2 mb-8 text-center">
+          <span class="text-xs font-semibold uppercase tracking-widest text-roseaccent">Atendimento Direto</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-bordo">Encomende o seu buquê</h2>
+          <p class="text-carvao/70 text-sm sm:text-base">Preencha os dados abaixo para enviar o seu pedido pronto para a Fleurie Buquês no WhatsApp.</p>
+        </div>
+
+        <form id="pedidoForm" class="space-y-5">
+          <div>
+            <label for="nomeCliente" class="block text-sm font-semibold text-carvao mb-1.5">Seu nome</label>
+            <input
+              type="text"
+              id="nomeCliente"
+              required
+              placeholder="Ex.: Mariana"
+              class="w-full rounded-xl border border-areia bg-creme/60 px-4 py-3 text-carvao focus:outline-none focus:border-bordo"
+            >
+          </div>
+
+          <div>
+            <label for="modeloBuque" class="block text-sm font-semibold text-carvao mb-1.5">Modelo escolhido</label>
+            <select
+              id="modeloBuque"
+              class="w-full rounded-xl border border-areia bg-creme/60 px-4 py-3 text-carvao focus:outline-none focus:border-bordo"
+            >
+              <option value="Buquê de Rosas de Cetim Vermelhas">Buquê de Rosas de Cetim Vermelhas</option>
+              <option value="Buquê de Borboletas Iluminado">Buquê de Borboletas Iluminado</option>
+              <option value="Buquê de Limpador de Cachimbos">Buquê de Limpador de Cachimbos</option>
+              <option value="Buquê com Fotos">Buquê com Fotos</option>
+              <option value="Buquê Romântico em Limpador de Cachimbos com Fotos">Buquê Romântico em Limpador de Cachimbos com Fotos</option>
+              <option value="Escolher meu modelo único">Escolher meu modelo único</option>
+            </select>
+          </div>
+
+          <div id="campoModeloUnico" class="hidden space-y-1.5 bg-rosado/30 border border-areia rounded-2xl p-4">
+            <label for="descricaoModeloUnico" class="block text-sm font-semibold text-bordo">
+              Como você quer o seu buquê?
+            </label>
+            <textarea
+              id="descricaoModeloUnico"
+              rows="3"
+              placeholder="Descreva como você imagina o buquê (flores, cores, estilo, tamanho, fotos ou detalhes únicos)..."
+              class="w-full rounded-xl border border-areia bg-white px-4 py-3 text-carvao focus:outline-none focus:border-bordo"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="observacoes" class="block text-sm font-semibold text-carvao mb-1.5">Observações e personalização</label>
+            <textarea
+              id="observacoes"
+              rows="4"
+              placeholder="Informe cores, mensagem do cartão, data desejada ou detalhes das fotos..."
+              class="w-full rounded-xl border border-areia bg-creme/60 px-4 py-3 text-carvao focus:outline-none focus:border-bordo"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 bg-bordo hover:bg-bordoDark text-white font-semibold py-3.5 px-6 rounded-xl transition shadow-sm"
+          >
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Enviar Pedido no WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-areia py-8 text-center text-sm text-carvao/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-1">
+      <p class="font-serif text-lg font-bold text-bordo">Fleurie Buquês</p>
+      <p>Buquês artesanais e personalizados feitos com carinho.</p>
+    </div>
+  </footer>
+
+  <script>
+    const STORE_PHONE = "5575983583768";
+    const selectModelo = document.getElementById("modeloBuque");
+    const campoModeloUnico = document.getElementById("campoModeloUnico");
+    const descricaoModeloUnico = document.getElementById("descricaoModeloUnico");
+
+    function atualizarCampoModeloUnico(focarCampo = false) {
+      const ehUnico = selectModelo.value === "Escolher meu modelo único";
+      campoModeloUnico.classList.toggle("hidden", !ehUnico);
+      descricaoModeloUnico.required = ehUnico;
+      if (ehUnico && focarCampo) {
+        descricaoModeloUnico.focus();
+      }
+    }
+
+    selectModelo.addEventListener("change", function () {
+      atualizarCampoModeloUnico(true);
+    });
+
+    function selecionarModelo(nomeModelo) {
+      if (selectModelo) {
+        selectModelo.value = nomeModelo;
+        atualizarCampoModeloUnico(false);
+      }
+      const secao = document.getElementById("encomenda");
+      if (secao) {
+        secao.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    document.getElementById("pedidoForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const nome = document.getElementById("nomeCliente").value.trim();
+      const modelo = selectModelo.value;
+      const detalheUnico = descricaoModeloUnico.value.trim();
+      const obs = document.getElementById("observacoes").value.trim();
+
+      let mensagem = `Olá, Fleurie Buquês! Meu nome é ${nome} e gostaria de encomendar: *${modelo}*.`;
+      if (modelo === "Escolher meu modelo único" && detalheUnico) {
+        mensagem += `\nComo quero o buquê: ${detalheUnico}`;
+      }
+      if (obs) {
+        mensagem += `\nObservações: ${obs}`;
+      }
+
+      const url = `https://wa.me/${STORE_PHONE}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    atualizarCampoModeloUnico(false);
+  </script>
+</body>
+  </html>
+  
